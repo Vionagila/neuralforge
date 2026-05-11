@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuralForge — Training Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app">
+        <!-- Top Navigation Bar -->
+        <header class="topnav">
+            <div class="topnav-brand">
+                <span class="brand-icon">⚡</span>
+                <span class="brand-text">NeuralForge</span>
+            </div>
+            <nav class="topnav-links">
+                <a href="#" class="nav-link active">Dashboard</a>
+                <a href="#" class="nav-link">Pipelines</a>
+                <a href="#" class="nav-link">Datasets</a>
+                <a href="#" class="nav-link">Experiments</a>
+                <a href="#" class="nav-link">Models</a>
+                <a href="#" class="nav-link">Teams</a>
+            </nav>
+            <div class="topnav-user">
+                <span class="user-badge">8 teams online</span>
+                <div class="user-avatar">VA</div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Hero Stats Row -->
+            <div class="hero-stats">
+                <div class="hero-card">
+                    <div class="hero-value">2.1B</div>
+                    <div class="hero-label">Monthly Tokens</div>
+                    <div class="hero-sub">+18% from last month</div>
+                </div>
+                <div class="hero-card">
+                    <div class="hero-value">1,247</div>
+                    <div class="hero-label">Datasets Processed</div>
+                    <div class="hero-sub">This month</div>
+                </div>
+                <div class="hero-card">
+                    <div class="hero-value">342</div>
+                    <div class="hero-label">Training Runs</div>
+                    <div class="hero-sub">99.2% success rate</div>
+                </div>
+                <div class="hero-card">
+                    <div class="hero-value">62</div>
+                    <div class="hero-label">ML Engineers</div>
+                    <div class="hero-sub">Across 8 teams</div>
+                </div>
+            </div>
+
+            <!-- Pipeline + Token Grid -->
+            <div class="grid-2col">
+                <!-- Active Pipelines -->
+                <div class="panel">
+                    <div class="panel-head">
+                        <h2>Active Pipelines</h2>
+                        <span class="tag-green">12 Running</span>
+                    </div>
+                    <div class="pipeline-list">
+                        <div class="pipe-item">
+                            <div class="pipe-stage-bar">
+                                <div class="pipe-stage completed">Pre</div>
+                                <div class="pipe-connector done"></div>
+                                <div class="pipe-stage completed">Aug</div>
+                                <div class="pipe-connector done"></div>
+                                <div class="pipe-stage active">Train</div>
+                                <div class="pipe-connector"></div>
+                                <div class="pipe-stage">Eval</div>
+                                <div class="pipe-connector"></div>
+                                <div class="pipe-stage">Report</div>
+                            </div>
+                            <div class="pipe-info">
+                                <span class="pipe-name">NLP Research — Sentiment v3</span>
+                                <span class="pipe-meta">Epoch 7/10 · Loss: 0.034 · 4.2M tokens</span>
+                            </div>
+                        </div>
+                        <div class="pipe-item">
+                            <div class="pipe-stage-bar">
+                                <div class="pipe-stage completed">Pre</div>
+                                <div class="pipe-connector done"></div>
+                                <div class="pipe-stage completed">Aug</div>
+                                <div class="pipe-connector done"></div>
+                                <div class="pipe-stage completed">Train</div>
+                                <div class="pipe-connector done"></div>
+                                <div class="pipe-stage active">Eval</div>
+                                <div class="pipe-connector"></div>
+                                <div class="pipe-stage">Report</div>
+                            </div>
+                            <div class="pipe-info">
+                                <span class="pipe-name">Vision Team — Object Detection v2</span>
+                                <span class="pipe-meta">Benchmark: MMLU 78.4% · 3.8M tokens</span>
+                            </div>
+                        </div>
+                        <div class="pipe-item">
+                            <div class="pipe-stage-bar">
+                                <div class="pipe-stage completed">Pre</div>
+                                <div class="pipe-connector done"></div>
+                                <div class="pipe-stage active">Aug</div>
+                                <div class="pipe-connector"></div>
+                                <div class="pipe-stage">Train</div>
+                                <div class="pipe-connector"></div>
+                                <div class="pipe-stage">Eval</div>
+                                <div class="pipe-connector"></div>
+                                <div class="pipe-stage">Report</div>
+                            </div>
+                            <div class="pipe-info">
+                                <span class="pipe-name">Synthetic Data — Code Gen Dataset</span>
+                                <span class="pipe-meta">Generating 100K samples · 6.8M tokens</span>
+                            </div>
+                        </div>
+                        <div class="pipe-item">
+                            <div class="pipe-stage-bar">
+                                <div class="pipe-stage active">Pre</div>
+                                <div class="pipe-connector"></div>
+                                <div class="pipe-stage">Aug</div>
+                                <div class="pipe-connector"></div>
+                                <div class="pipe-stage">Train</div>
+                                <div class="pipe-connector"></div>
+                                <div class="pipe-stage">Eval</div>
+                                <div class="pipe-connector"></div>
+                                <div class="pipe-stage">Report</div>
+                            </div>
+                            <div class="pipe-info">
+                                <span class="pipe-name">Applied ML — Customer Support v5</span>
+                                <span class="pipe-meta">Cleaning 50K records · 2.1M tokens</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Token Breakdown -->
+                <div class="panel">
+                    <div class="panel-head">
+                        <h2>Token Breakdown</h2>
+                        <span class="tag-green">2.1B Total</span>
+                    </div>
+                    <div class="token-bars">
+                        <div class="token-row">
+                            <span class="token-label">Synthetic Generation</span>
+                            <div class="token-bar-track">
+                                <div class="token-bar-fill" style="width: 100%; background: #10B981;">680M</div>
+                            </div>
+                        </div>
+                        <div class="token-row">
+                            <span class="token-label">Data Preprocessing</span>
+                            <div class="token-bar-track">
+                                <div class="token-bar-fill" style="width: 76%; background: #34D399;">520M</div>
+                            </div>
+                        </div>
+                        <div class="token-row">
+                            <span class="token-label">Evaluation</span>
+                            <div class="token-bar-track">
+                                <div class="token-bar-fill" style="width: 62%; background: #6EE7B7;">420M</div>
+                            </div>
+                        </div>
+                        <div class="token-row">
+                            <span class="token-label">Training Config</span>
+                            <div class="token-bar-track">
+                                <div class="token-bar-fill" style="width: 26%; background: #A7F3D0;">180M</div>
+                            </div>
+                        </div>
+                        <div class="token-row">
+                            <span class="token-label">Reports</span>
+                            <div class="token-bar-track">
+                                <div class="token-bar-fill" style="width: 24%; background: #D1FAE5;">160M</div>
+                            </div>
+                        </div>
+                        <div class="token-row">
+                            <span class="token-label">Collaboration</span>
+                            <div class="token-bar-track">
+                                <div class="token-bar-fill" style="width: 21%; background: #ECFDF5;">140M</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Teams + Experiments -->
+            <div class="grid-2col">
+                <div class="panel">
+                    <div class="panel-head">
+                        <h2>ML Teams</h2>
+                        <span class="tag-green">8 Active</span>
+                    </div>
+                    <div class="team-grid">
+                        <div class="team-card">
+                            <div class="team-icon" style="background: #059669;">NLP</div>
+                            <div class="team-detail">
+                                <span class="team-name">NLP Research</span>
+                                <span class="team-stat">12 engineers · 480M tokens</span>
+                            </div>
+                        </div>
+                        <div class="team-card">
+                            <div class="team-icon" style="background: #10B981;">VIS</div>
+                            <div class="team-detail">
+                                <span class="team-name">Vision Team</span>
+                                <span class="team-stat">8 engineers · 320M tokens</span>
+                            </div>
+                        </div>
+                        <div class="team-card">
+                            <div class="team-icon" style="background: #34D399;">DAT</div>
+                            <div class="team-detail">
+                                <span class="team-name">Data Platform</span>
+                                <span class="team-stat">10 engineers · 280M tokens</span>
+                            </div>
+                        </div>
+                        <div class="team-card">
+                            <div class="team-icon" style="background: #6EE7B7;">MLO</div>
+                            <div class="team-detail">
+                                <span class="team-name">MLOps</span>
+                                <span class="team-stat">8 engineers · 240M tokens</span>
+                            </div>
+                        </div>
+                        <div class="team-card">
+                            <div class="team-icon" style="background: #059669;">EVL</div>
+                            <div class="team-detail">
+                                <span class="team-name">Evaluation</span>
+                                <span class="team-stat">6 engineers · 220M tokens</span>
+                            </div>
+                        </div>
+                        <div class="team-card">
+                            <div class="team-icon" style="background: #10B981;">SYN</div>
+                            <div class="team-detail">
+                                <span class="team-name">Synthetic Data</span>
+                                <span class="team-stat">7 engineers · 260M tokens</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-head">
+                        <h2>Recent Experiments</h2>
+                        <span class="tag-green">342 Total</span>
+                    </div>
+                    <div class="exp-list">
+                        <div class="exp-item">
+                            <div class="exp-status success"></div>
+                            <div class="exp-info">
+                                <span class="exp-name">sentiment-bert-v3.2</span>
+                                <span class="exp-metric">Accuracy: 94.2% · F1: 91.8%</span>
+                            </div>
+                            <span class="exp-time">2h ago</span>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-status success"></div>
+                            <div class="exp-info">
+                                <span class="exp-name">yolo-v8-custom-v2</span>
+                                <span class="exp-metric">mAP: 87.3% · FPS: 142</span>
+                            </div>
+                            <span class="exp-time">5h ago</span>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-status running"></div>
+                            <div class="exp-info">
+                                <span class="exp-name">code-gen-7b-v1.4</span>
+                                <span class="exp-metric">Perplexity: 8.42 · BLEU: 67.3</span>
+                            </div>
+                            <span class="exp-time">Running</span>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-status failed"></div>
+                            <div class="exp-info">
+                                <span class="exp-name">translation-es-v2</span>
+                                <span class="exp-metric">OOM at epoch 4 · Retrying</span>
+                            </div>
+                            <span class="exp-time">1h ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "neuralforge"
+version = "1.0.0"
+description = "AI Model Training Pipeline Platform"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+authors = [{name = "Vionagila"}]
+keywords = ["ai", "machine-learning", "training-pipeline", "mimo", "xiaomi"]
+
+[project.urls]
+Homepage = "https://github.com/Vionagila/neuralforge"
+Repository = "https://github.com/Vionagila/neuralforge"
